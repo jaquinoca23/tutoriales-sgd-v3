@@ -2,6 +2,7 @@ const $ = (selector) => document.querySelector(selector);
 const icono = (id) => `<svg class="icono"><use href="#${id}"/></svg>`;
 const normalizar = (texto) => texto.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const rutaDe = (video) => `${CONFIG.carpetaVideos}/${video.archivo}.mp4`;
+const miniaturaDe = (video) => `${CONFIG.carpetaMiniaturas}/${video.archivo}.jpeg`;
 
 // El navegador puede bloquear el almacenamiento (modo privado, archivos locales).
 const memoria = {
@@ -45,6 +46,7 @@ function pintarVideos() {
   $('#rejilla').innerHTML = visibles.map(v => `
     <button class="video tarjeta" type="button" data-id="${v.id}">
       <span class="video__portada">
+        <img class="video__miniatura" src="${miniaturaDe(v)}" alt="" aria-hidden="true">
         ${icono(CATEGORIAS[v.categoria].icono)}
         <span class="video__play">${icono('i-play')}</span>
         <span class="video__numero">${String(v.numero).padStart(2, '0')}</span>
@@ -55,6 +57,11 @@ function pintarVideos() {
         <span class="etiqueta">${CATEGORIAS[v.categoria].nombre}</span>
       </span>
     </button>`).join('');
+
+  // Si falta una miniatura, se conserva la portada degradada actual.
+  $('#rejilla').querySelectorAll('.video__miniatura').forEach(img => {
+    img.addEventListener('error', () => img.remove(), { once: true });
+  });
 
   $('#tituloLista').textContent = categoriaActiva === 'todos' ? 'Todos los videos' : CATEGORIAS[categoriaActiva].nombre;
   $('#vacio').hidden = visibles.length > 0;
@@ -134,6 +141,21 @@ $('#btnTema').addEventListener('click', () => {
 /* ---------- Inicio ---------- */
 document.querySelectorAll('[data-config]').forEach(el => { el.textContent = CONFIG[el.dataset.config]; });
 document.querySelectorAll('[data-enlace-sgd]').forEach(el => { el.href = CONFIG.urlSGD; });
+
+// Resalta en el menú la sección que está pasando por el área visible.
+const enlacesMenu = [...document.querySelectorAll('.menu a[href^="#"]')];
+const observadorSecciones = new IntersectionObserver((entradas) => {
+  const visible = entradas.find(entrada => entrada.isIntersecting);
+  if (!visible) return;
+  enlacesMenu.forEach(enlace => {
+    const activo = enlace.hash === `#${visible.target.id}`;
+    enlace.classList.toggle('activo', activo);
+    if (activo) enlace.setAttribute('aria-current', 'location');
+    else enlace.removeAttribute('aria-current');
+  });
+}, { rootMargin: '-90px 0px -60% 0px' });
+
+document.querySelectorAll('main > section[id]').forEach(seccion => observadorSecciones.observe(seccion));
 
 // Las imágenes opcionales desaparecen si no existen.
 document.querySelectorAll('[data-opcional]').forEach(img => {

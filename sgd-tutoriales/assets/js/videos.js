@@ -17,10 +17,11 @@ const VIDEOS = [
   ['08-observar-archivar',        'Observar o archivar un documento',         'atencion'],
   ['09-deshacer-accion',          'Deshacer una acción',                      'gestion'],
   ['10-visto-bueno',              'Pedir y dar un visto bueno',               'firma'],
-  ['11-referencias-expediente',   'Referencias y expediente',                 'gestion'],
-  ['12-cambiar-oficina',          'Cambiar de oficina',                       'gestion'],
-  ['13-seguimiento-documento',    'Seguimiento de un documento',              'gestion'],
-  ['14-tramite-prioridad',        'Trámite, prioridad e indicaciones',        'atencion'],
-  ['15-atender-en-plazo',         'Atender en plazo',                         'atencion'],
-  ['16-certificado-firma',        'Elegir tu certificado de firma',           'firma']
+  ['11-adjuntar-anexos',          'Adjuntar anexos - SGD v3.0',                'elaboracion'],
+  ['12-referencias-expediente',   'Referencias y expediente - SGD v3.0',       'gestion'],
+  ['13-cambiar-oficina',          'Cambiar de oficina',                       'gestion'],
+  ['14-seguimiento-documento',    'Seguimiento de un documento',              'gestion'],
+  ['15-tramite-prioridad',        'Trámite, prioridad e indicaciones',        'atencion'],
+  ['16-atender-en-plazo',         'Atender en plazo',                         'atencion'],
+  ['17-certificado-firma',        'Elegir tu certificado de firma',           'firma']
 ].map(([archivo, titulo, categoria], i) => ({ id: archivo, numero: i + 1, archivo, titulo, categoria }));

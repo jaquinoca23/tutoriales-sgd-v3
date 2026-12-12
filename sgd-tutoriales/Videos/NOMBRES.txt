@@ -10,9 +10,10 @@ Copia tus videos aquí con estos nombres exactos (formato MP4, códec H.264):
 08-observar-archivar.mp4         Observar o archivar un documento
 09-deshacer-accion.mp4           Deshacer una acción
 10-visto-bueno.mp4               Pedir y dar un visto bueno
-11-referencias-expediente.mp4    Referencias y expediente
-12-cambiar-oficina.mp4           Cambiar de oficina
-13-seguimiento-documento.mp4     Seguimiento de un documento
-14-tramite-prioridad.mp4         Trámite, prioridad e indicaciones
-15-atender-en-plazo.mp4          Atender en plazo
-16-certificado-firma.mp4         Elegir tu certificado de firma
+11-adjuntar-anexos.mp4           Adjuntar anexos - SGD v3.0
+12-referencias-expediente.mp4    Referencias y expediente - SGD v3.0
+13-cambiar-oficina.mp4           Cambiar de oficina
+14-seguimiento-documento.mp4     Seguimiento de un documento
+15-tramite-prioridad.mp4         Trámite, prioridad e indicaciones
+16-atender-en-plazo.mp4          Atender en plazo
+17-certificado-firma.mp4         Elegir tu certificado de firma

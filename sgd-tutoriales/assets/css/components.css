@@ -11,8 +11,7 @@
 
 /* Avance */
 .tarjeta { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); box-shadow: var(--sombra); }
-.resumen { position: relative; padding: 2rem; width: 100%; max-width: 560px; justify-self: end; }
-.resumen__mascota { position: absolute; right: 1rem; bottom: 100%; margin-bottom: -2.5rem; height: 140px; }
+.resumen { position: relative; padding: 2rem; width: 100%; max-width: 620px; justify-self: start; }
 .resumen__cifra { margin: .5rem 0; color: var(--texto-suave); }
 .resumen__cifra strong { font-size: 2rem; color: var(--acento); }
 .barra { height: 8px; background: var(--azul-suave); border-radius: 99px; overflow: hidden; }
@@ -36,12 +35,18 @@
 .video:hover { transform: translateY(-3px); border-color: var(--acento); }
 .video__portada { position: relative; display: grid; place-items: center; aspect-ratio: 16 / 9; background: linear-gradient(135deg, #1e0a8c, #3b5bdb); color: #fff; }
 .video__portada > .icono { position: absolute; right: .75rem; bottom: .65rem; font-size: 2.4rem; opacity: .35; }
+.video__miniatura { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.video__portada > .icono, .video__play, .video__numero, .video__visto { z-index: 1; }
 .video__play { position: absolute; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: #fff; color: #1e0a8c; font-size: 1.2rem; box-shadow: 0 4px 14px rgba(0, 0, 0, .25); }
 .video__play .icono { fill: currentColor; }
 .video__numero { position: absolute; left: .75rem; top: .6rem; font-weight: 700; font-size: .85rem; }
 .video__visto { position: absolute; right: .6rem; top: .6rem; display: flex; align-items: center; gap: .25rem; background: var(--verde); color: #fff; border-radius: 99px; padding: .15rem .6rem; font-size: .75rem; }
 .video__info { padding: 1rem; display: flex; flex-direction: column; align-items: flex-start; gap: .6rem; }
 .video__titulo { font-weight: 700; line-height: 1.35; }
+
+@media (max-width: 560px) {
+  .resumen { padding: 1.5rem; }
+}
 .vacio { text-align: center; color: var(--texto-suave); padding: 3rem 0; }
 
 /* Reproductor */
