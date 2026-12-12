@@ -1,0 +1,18 @@
+Copia tus videos aquí con estos nombres exactos (formato MP4, códec H.264):
+
+01-crear-emitir-proveido.mp4     Crear y emitir un proveído
+02-regresar-a-proyecto.mp4       Regresar un documento a proyecto
+03-corregir-antes-de-firmar.mp4  Corregir un documento antes de firmarlo
+04-generar-enviar-despacho.mp4   Generar y enviar a despacho
+05-editar-regenerar.mp4          Editar o regenerar el documento
+06-recibir-documento.mp4         Recibir un documento
+07-responder-derivar.mp4         Responder o derivar un documento
+08-observar-archivar.mp4         Observar o archivar un documento
+09-deshacer-accion.mp4           Deshacer una acción
+10-visto-bueno.mp4               Pedir y dar un visto bueno
+11-referencias-expediente.mp4    Referencias y expediente
+12-cambiar-oficina.mp4           Cambiar de oficina
+13-seguimiento-documento.mp4     Seguimiento de un documento
+14-tramite-prioridad.mp4         Trámite, prioridad e indicaciones
+15-atender-en-plazo.mp4          Atender en plazo
+16-certificado-firma.mp4         Elegir tu certificado de firma
